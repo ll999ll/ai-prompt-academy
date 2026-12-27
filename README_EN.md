@@ -2,7 +2,7 @@
 
 ![AI Prompt Academy](assets/banner.webp)
 
-**38 copy-paste AI prompt templates across 10 categories, auto-updated daily from X community findings (originally rewritten).**
+**44 copy-paste AI prompt templates across 10 categories, auto-updated daily from X community findings (originally rewritten).**
 
 🌐 Live site: https://tools-site-kk7x.onrender.com
 ⭐ If this helps you, a Star keeps the daily updates going!
