@@ -151,3 +151,20 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 - 10 秒镜头三段时间轴
 
 > **2026-12-28 大扩容**：模板总数 38，覆盖 10 大场景。
+
+## 🐦 X 上的 AI 教程博主推荐
+
+| 博主 | 方向 | 为什么值得关注 |
+|---|---|---|
+| [李继刚 @lijigang](https://x.com/lijigang) | 中文 · 提示词 | 提示词圈代表人物，经常直接放出完整 Prompt，拿来就能用；擅长把抽象概念写成结构化提示词。 |
+| [宝玉 @dotey](https://x.com/dotey) | 中文 · AI 资讯 | 用中文跟进全球 AI 新闻与产品动态，解读快、信息密度高。 |
+| [歸藏 @op7418](https://x.com/op7418) | 中文 · 图像/视频/设计 | 长期追踪 AI 图像、视频和设计工具，新模型新玩法更新很快，实测图多。 |
+| [向阳乔木 @vista8](https://x.com/vista8) | 中文 · Prompt/Vibe Coding | 分享 Prompt 技巧和 Vibe Coding 实战经验，偏动手落地。 |
+| [数字生命卡兹克 @Khazix0918](https://x.com/Khazix0918) | 中文 · AI 产品 | AI 产品重度用户视角，测评和玩法贴近普通人使用场景。 |
+| [小洛 @lwssfxhj](https://x.com/lwssfxhj) | 中文 · AI 工作流 | 本站长期工作规范的来源：20 条把 AI 养成靠谱助手的提示词，条条能落地。 |
+| [贾斯泊 Jasper @JasperDai999](https://x.com/JasperDai999) | 中文 · Agent 进化 | 本站每日扫描机制的来源：让 AI 每天刷 X、百分制打分、自己进化。 |
+| [Andrej Karpathy @karpathy](https://x.com/karpathy) | 英文 · 大模型原理 | 前 OpenAI/Tesla AI 负责人，用大白话讲清大模型和 Agent，帖子少但每条都是干货。 |
+| [Simon Willison @simonw](https://x.com/simonw) | 英文 · LLM 实操 | 每天记录真实提示词、失败案例和工具拆解，Coding Agent 实操第一人。 |
+| [Ethan Mollick @emollick](https://x.com/emollick) | 英文 · AI 与工作 | 沃顿商学院教授，用实证研究讲 AI 在工作和教育中的真实用法。 |
+| [Peter Yang @petergyang](https://x.com/petergyang) | 英文 · Personal Agent | 横向测评各家个人智能体，告诉你实际用起来到底怎样。 |
+| [Riley Goodside @goodside](https://x.com/goodside) | 英文 · 提示词工程 | 提示词工程先驱（前 Google DeepMind/Scale），分享前沿提示词技巧。 |
