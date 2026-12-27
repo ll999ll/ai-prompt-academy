@@ -2,6 +2,8 @@
 
 ![AI 提示词学院](assets/banner.webp)
 
+[English](README_EN.md) · [贡献指南](CONTRIBUTING.md)
+
 ## 界面预览
 
 ![界面预览](assets/showcase.webp)
@@ -174,3 +176,8 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 | [Ethan Mollick @emollick](https://x.com/emollick) | 英文 · AI 与工作 | 沃顿商学院教授，用实证研究讲 AI 在工作和教育中的真实用法。 |
 | [Peter Yang @petergyang](https://x.com/petergyang) | 英文 · Personal Agent | 横向测评各家个人智能体，告诉你实际用起来到底怎样。 |
 | [Riley Goodside @goodside](https://x.com/goodside) | 英文 · 提示词工程 | 提示词工程先驱（前 Google DeepMind/Scale），分享前沿提示词技巧。 |
+
+
+## Star History
+
+[![Star History Chart](https://api.star-history.com/svg?repos=ll999ll/ai-prompt-academy&type=Date)](https://star-history.com/#ll999ll/ai-prompt-academy&Date)

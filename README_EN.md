@@ -1,0 +1,33 @@
+# AI Prompt Academy
+
+![AI Prompt Academy](assets/banner.webp)
+
+**38 copy-paste AI prompt templates across 10 categories, auto-updated daily from X community findings (originally rewritten).**
+
+🌐 Live site: https://tools-site-kk7x.onrender.com
+⭐ If this helps you, a Star keeps the daily updates going!
+
+## Core method: the 4 parts of a good prompt
+
+| Part | What it does |
+|---|---|
+| Role | Tell the AI who to be |
+| Context | Your situation, constraints, materials |
+| Format | Output structure, length, style |
+| Boundaries | What not to do, what to ask first |
+
+## Categories
+
+Questioning · Writing & Office · Decision Making · AI Agents · AI Video · Coding · Study & Exams · Marketing · Data Analysis · Image Generation
+
+Each category has its own page, e.g. [Coding](https://tools-site-kk7x.onrender.com/templates/code.html), [Marketing](https://tools-site-kk7x.onrender.com/templates/market.html).
+
+## Daily updates
+
+Every day we scan X for new prompt/Agent techniques, rewrite 1–3 worthwhile ones into templates, regenerate the banner, and sync the site + this repo.
+
+## Support
+
+USDT (TRC20): `TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY`
+
+MIT License. Templates are original expressions — copy freely.
