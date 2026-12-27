@@ -2,6 +2,12 @@
 
 ![AI 提示词学院](assets/banner.webp)
 
+## 界面预览
+
+![界面预览](assets/showcase.webp)
+
+在线体验：https://tools-site-kk7x.onrender.com （十大分类各有独立页面，如 [编程开发](https://tools-site-kk7x.onrender.com/templates/code.html)、[营销运营](https://tools-site-kk7x.onrender.com/templates/market.html)）
+
 # 🤖 AI 提示词学院
 
 **每天更新的 AI 提示词与使用教程 · 把 AI 用出十倍生产力**
