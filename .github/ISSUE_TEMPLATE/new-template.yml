@@ -1,0 +1,24 @@
+name: 贡献新模板
+description: 提交一个新的提示词模板
+labels: ["新模板"]
+body:
+  - type: dropdown
+    id: category
+    attributes:
+      label: 分类
+      options: [提问技巧, 写作办公, 决策分析, Agent 进阶, AI 视频, 编程开发, 学习考试, 营销运营, 数据分析, 图片生成]
+    validations: {required: true}
+  - type: input
+    id: title
+    attributes: {label: 模板标题, placeholder: 一句话说清解决什么问题}
+    validations: {required: true}
+  - type: textarea
+    id: desc
+    attributes: {label: 说明, placeholder: 为什么有效，适用场景}
+  - type: textarea
+    id: prompt
+    attributes: {label: 模板正文, placeholder: 可直接复制，用【】标注需替换的部分}
+    validations: {required: true}
+  - type: input
+    id: source
+    attributes: {label: 来源（可选）, placeholder: 原作者或链接}
