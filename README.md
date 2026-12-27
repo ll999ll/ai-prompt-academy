@@ -15,7 +15,7 @@
 **每天更新的 AI 提示词与使用教程 · 把 AI 用出十倍生产力**
 
 [![Daily Update](https://img.shields.io/badge/更新-每日自动-blueviolet)](https://github.com/ll999ll/ai-prompt-academy)
-[![Templates](https://img.shields.io/badge/模板-38%2B-22d3ee)](#模板目录)
+[![Templates](https://img.shields.io/badge/模板-44%2B-22d3ee)](#模板目录)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 🌐 在线版（带一键复制）：**https://tools-site-kk7x.onrender.com**
@@ -158,7 +158,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 - 给项目写一页规则文件 · 大任务拆链条一步一验收
 - 10 秒镜头三段时间轴
 
-> **2026-12-28 大扩容**：模板总数 38，覆盖 10 大场景。
+> **2026-12-28 大扩容**：模板总数 44，覆盖 10 大场景。新增深色模式、收藏、分享、今日模板、分类独立页、英文版与贡献指南。
 
 ## 🐦 X 上的 AI 教程博主推荐
 
