@@ -15,7 +15,7 @@
 **每天更新的 AI 提示词与使用教程 · 把 AI 用出十倍生产力**
 
 [![Daily Update](https://img.shields.io/badge/更新-每日自动-blueviolet)](https://github.com/ll999ll/ai-prompt-academy)
-[![Templates](https://img.shields.io/badge/模板-47%2B-22d3ee)](#模板目录)
+[![Templates](https://img.shields.io/badge/模板-50%2B-22d3ee)](#模板目录)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 🌐 在线版（带一键复制）：**https://tools-site-kk7x.onrender.com**
@@ -70,10 +70,12 @@
 - 一句话起一队子代理：use a workflow
 - 夜间工厂三件套：工单、闸门、停工条件
 - 规则文件瘦身：删掉「哄旧模型」的指令
+- 双模型互查：一个规划，一个建造
 
 ### 🎬 AI 视频
 - 视频提示词：动作要同时发生，不要回合制
 - 一张首帧塞多张参考图
+- 产品图变视频：动镜头，不动产品
 
 > 每个模板的完整可复制文本在[在线版](https://tools-site-kk7x.onrender.com)，点「复制模板」把换成你的情况即可，ChatGPT / Claude / DeepSeek / 豆包通用。
 
@@ -98,7 +100,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 
 ## 来源与版权
 
-方法来源：X 等社区公开分享（@lwssfxhj、@JasperDai999、@poteto、@zdk003zdk 等）、飞飞的AI实验室、Facebook 公开分享（Li Xiao Fei）、X 公开分享（@0xMovez）、CodeInTechnology（2026-12-26），经整理改写，版权归原作者。本仓库模板文本为原创表达，采用 MIT 协议。
+方法来源：X 等社区公开分享（@lwssfxhj、@JasperDai999、@poteto、@zdk003zdk 等）、飞飞的AI实验室、Facebook 公开分享（Li Xiao Fei）、X 公开分享（@0xMovez）、CodeInTechnology（2026-12-26）、X 公开分享（@trq212、@humzaakhalid）、Jovita 编辑部（2026-12-28），经整理改写，版权归原作者。本仓库模板文本为原创表达，采用 MIT 协议。
 
 ---
 
@@ -113,13 +115,15 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 | 等级 | 目标 | 核心模板 |
 |---|---|---|
 | Lv.1 会提问 | 一次说清需求，返工减半 | 四个零件、让 AI 先采访你、先优化提示词再执行 |
-| Lv.2 会验收 | 输出直接能用 | 结论先行、严格审稿人、验收标准 |
+| Lv.2 会验收 | 输出直接能用 | 结论先行、严格审稿人、验收标准、决策清单 |
 | Lv.3 会决策 | 重要决定有数据和反方意见 | 方案对比、下单前挑毛病、核实免费 |
-| Lv.4 会養 Agent | AI 自己进化，你只做選擇题 | 长期规矩、每日掃描、百分制打分、动态工作流、夜间工厂闸门、规则文件瘦身 |
+| Lv.4 会养 Agent | AI 自己进化，你只做选择题 | 长期规矩、每日扫描、百分制打分、动态工作流、夜间工厂闸门、规则文件瘦身、双模型互查 |
 
 ## 📝 更新日志
 
-- **2026-12-28** 每日更新：新增 3 个模板（10 倍提速挑戰／夜间工厂三件套／规则文件瘦身），总数 47；換新介紹图
+- **2026-12-29** 每日更新：新增 3 个模板（决策清单／产品图变视频／双模型互查），总数 50；换新介绍图，全站简体统一
+
+- **2026-12-28** 每日更新：新增 3 个模板（10 倍提速挑战／夜间工厂三件套／规则文件瘦身），总数 47；换新介绍图
 
 - **2026-12-28** 新增 2 个模板（先优化提示词再执行 / 一句话起子代理流水线），补充子代理使用 FAQ
 - **2026-12-28** 新增 3 个模板（验收标准 / 一次只修一处 / 简历要点）；网站上线学习路线、搜索、FAQ
@@ -130,11 +134,13 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 **适用于哪些 AI？** ChatGPT、Claude、DeepSeek、豆包、Kimi 通用，把【】换成你的情况即可。
 **多久更新？** 每天自动扫描社区新玩法，打分筛选后原创改写更新，没好内容不硬凑。
 **能商用吗？** MIT 协议，可以。
+**双模型互查值得吗？** 重要交付值得；日常小任务单模型加决策清单就够。
 **什么时候值得派子代理？** 跨几十个文件的批量排查/迁移或大范围调研时；只改一两个文件单兵更快，也更省额度。
 
 
 ### 💻 编程开发
 - 给目标「灌水」10 倍，先量测再重构
+- 交付时附决策清单：摊开 AI 替你做的决定
 - 写代码前先澄清需求
 - Bug 定位四件套
 - 代码审查清单式
@@ -171,7 +177,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 |---|---|---|
 | [李继刚 @lijigang](https://x.com/lijigang) | 中文 · 提示词 | 提示词圈代表人物，经常直接放出完整 Prompt，拿来就能用；擅长把抽象概念写成结构化提示词。 |
 | [宝玉 @dotey](https://x.com/dotey) | 中文 · AI 资讯 | 用中文跟进全球 AI 新闻与产品动态，解读快、信息密度高。 |
-| [歸藏 @op7418](https://x.com/op7418) | 中文 · 图像/视频/设计 | 长期追踪 AI 图像、视频和设计工具，新模型新玩法更新很快，实测图多。 |
+| [归藏 @op7418](https://x.com/op7418) | 中文 · 图像/视频/设计 | 长期追踪 AI 图像、视频和设计工具，新模型新玩法更新很快，实测图多。 |
 | [向阳乔木 @vista8](https://x.com/vista8) | 中文 · Prompt/Vibe Coding | 分享 Prompt 技巧和 Vibe Coding 实战经验，偏动手落地。 |
 | [数字生命卡兹克 @Khazix0918](https://x.com/Khazix0918) | 中文 · AI 产品 | AI 产品重度用户视角，测评和玩法贴近普通人使用场景。 |
 | [小洛 @lwssfxhj](https://x.com/lwssfxhj) | 中文 · AI 工作流 | 本站长期工作规范的来源：20 条把 AI 养成靠谱助手的提示词，条条能落地。 |
