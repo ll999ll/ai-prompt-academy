@@ -15,7 +15,7 @@
 **每天更新的 AI 提示词与使用教程 · 把 AI 用出十倍生产力**
 
 [![Daily Update](https://img.shields.io/badge/更新-每日自动-blueviolet)](https://github.com/ll999ll/ai-prompt-academy)
-[![Templates](https://img.shields.io/badge/模板-56%2B-22d3ee)](#模板目录)
+[![Templates](https://img.shields.io/badge/模板-59%2B-22d3ee)](#模板目录)
 [![License](https://img.shields.io/badge/License-MIT-green)](LICENSE)
 
 🌐 在线版（带一键复制）：**https://tools-site-kk7x.onrender.com**
@@ -74,6 +74,7 @@
 - 双模型互查：一个规划，一个建造
 - 一个窗口管全部：让 Agent 互相喊话
 - 管理者不写代码：五阶段流水线
+- 三明治工作流：前組裝、後歸一、空輸入先攔
 
 ### 🎬 AI 视频
 - 视频提示词：动作要同时发生，不要回合制
@@ -104,7 +105,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 
 ## 来源与版权
 
-方法来源：X 等社区公开分享（@lwssfxhj、@JasperDai999、@poteto、@zdk003zdk 等）、飞飞的AI实验室、Facebook 公开分享（Li Xiao Fei）、X 公开分享（@0xMovez）、CodeInTechnology（2026-12-26）、X 公开分享（@trq212、@humzaakhalid）、Jovita 编辑部（2026-12-28）、X 公开分享（@apunlisted，2026-12-29）、Maxi Contieri（DEV Community，2026-12-29）、字节跳动 Seed（SeedWorld，2026-12-29）、Alex Carter（Medium，2026-12）、X 公开分享（@poteto，2026-12-30）、Agent Playbooks（2026-12-30），经整理改写，版权归原作者。本仓库模板文本为原创表达，采用 MIT 协议。
+方法来源：X 等社区公开分享（@lwssfxhj、@JasperDai999、@poteto、@zdk003zdk 等）、飞飞的AI实验室、Facebook 公开分享（Li Xiao Fei）、X 公开分享（@0xMovez）、CodeInTechnology（2026-12-26）、X 公开分享（@trq212、@humzaakhalid）、Jovita 编辑部（2026-12-28）、X 公开分享（@apunlisted，2026-12-29）、Maxi Contieri（DEV Community，2026-12-29）、字节跳动 Seed（SeedWorld，2026-12-29）、Alex Carter（Medium，2026-12）、X 公开分享（@poteto，2026-12-30）、Agent Playbooks（2026-12-30）、野陽 Cloud／AI拍檔（2026-12-31）、Eigenlabs Studio（dev.to，2026-12-31）、CloudNinjas 報道 OpenAI Performance Factory（2026-12-31），经整理改写，版权归原作者。本仓库模板文本为原创表达，采用 MIT 协议。
 
 ---
 
@@ -121,9 +122,11 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 | Lv.1 会提问 | 一次说清需求，返工减半 | 四个零件、让 AI 先采访你、先优化提示词再执行、报告症状标注猜测 |
 | Lv.2 会验收 | 输出直接能用 | 结论先行、严格审稿人、验收标准、决策清单、交付贴证据 |
 | Lv.3 会决策 | 重要决定有数据和反方意见 | 方案对比、下单前挑毛病、核实免费 |
-| Lv.4 会养 Agent | AI 自己进化，你只做选择题 | 长期规矩、每日扫描、百分制打分、动态工作流、夜间工厂闸门、规则文件瘦身、双模型互查、Agent 双向喊话、五阶段流水线 |
+| Lv.4 会养 Agent | AI 自己进化，你只做选择题 | 长期规矩、每日扫描、百分制打分、动态工作流、夜间工厂闸门、规则文件瘦身、双模型互查、Agent 双向喊话、五阶段流水线、三明治工作流 |
 
 ## 📝 更新日志
+
+- **2027-01-01** 每日更新：新增 3 個模板（低粉爆款選題／三明治工作流／效能優化先排名），總數 59；換新介紹圖，首頁搜尋範例更新
 
 - **2026-12-31** 每日更新：新增 3 个模板（报告症状标注猜测／五阶段流水线／客户反馈变路线图），总数 56；换新介绍图，首页搜索示例更新
 
@@ -144,6 +147,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 **能商用吗？** MIT 协议，可以。
 **双模型互查值得吗？** 重要交付值得；日常小任务单模型加决策清单就够。
 **猜测会带偏 AI 吗？** 会，报告症状并把猜测标明，先验证再改。
+**自動化跑出空結果怎麼辦？** 先攔空輸入跳過 AI，解析失敗保留原文。
 **多个 Agent 要全套打通吗？** 不用，先跑通一条双向链路再慢慢加。
 **什么时候值得派子代理？** 跨几十个文件的批量排查/迁移或大范围调研时；只改一两个文件单兵更快，也更省额度。
 
@@ -152,6 +156,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 - 给目标「灌水」10 倍，先量测再重构
 - 交付时附决策清单：摊开 AI 替你做的决定
 - 别说做完了，贴证据：可执行验收线
+- 效能優化先排名：收益、代價、查重再修
 - 写代码前先澄清需求
 - Bug 定位四件套
 - 代码审查清单式
@@ -165,6 +170,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 - 小红书种草：约束写成数字
 - 标题钩子五型各来一个
 - 客户反馈变路线图：先计数再排优先级
+- 低粉爆款選題：先算倍數，再打分深挖
 
 ### 📊 数据分析
 - 先体检，后分析
@@ -181,7 +187,7 @@ TWCUn5tnhvauHV3gg3FvKCTkHUEeLG5EwY
 - 给项目写一页规则文件 · 大任务拆链条一步一验收
 - 10 秒镜头三段时间轴
 
-> **2026-12-28 大扩容**：覆盖 10 大场景（现总数 56）。新增深色模式、收藏、分享、今日模板、分类独立页、英文版与贡献指南。
+> **2026-12-28 大扩容**：覆盖 10 大场景（现总数 59）。新增深色模式、收藏、分享、今日模板、分类独立页、英文版与贡献指南。
 
 ## 🐦 X 上的 AI 教程博主推荐
 
