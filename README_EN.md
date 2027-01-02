@@ -2,7 +2,7 @@
 
 ![AI Prompt Academy](assets/banner.webp)
 
-**59 copy-paste AI prompt templates across 10 categories, auto-updated daily from X community findings (originally rewritten).**
+**62 copy-paste AI prompt templates across 10 categories, auto-updated daily from X community findings (originally rewritten).**
 
 🌐 Live site: https://tools-site-kk7x.onrender.com
 ⭐ If this helps you, a Star keeps the daily updates going!
@@ -23,6 +23,8 @@ Questioning · Writing & Office · Decision Making · AI Agents · AI Video · C
 Each category has its own page, e.g. [Coding](https://tools-site-kk7x.onrender.com/templates/code.html), [Marketing](https://tools-site-kk7x.onrender.com/templates/market.html).
 
 ## Daily updates
+
+- **2027-01-02**: +3 templates (brief in four parts, no steps; three one-page judgment files; turn rules into checks and plant five bugs), 62 total.
 
 - **2027-01-01**: +3 templates (low-follower viral topic mining; prompt-AI-parse sandwich workflow; rank performance fixes before coding), 59 total.
 
